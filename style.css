@@ -1,0 +1,293 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f8f2;
+    color: #35483b;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background-color: #dcebdc;
+    text-align: center;
+    padding: 30px;
+    color: #355b42;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #496b50;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #dcebdc;
+    text-decoration: underline;
+}
+
+/* HOME PAGE */
+
+.hero {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.hero-content {
+    flex: 2;
+}
+
+.tagline {
+    color: #78977c;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #355b42;
+    margin: 15px 0;
+}
+
+.hero h2 span {
+    color: #769b79;
+}
+
+.hero h3 {
+    color: #55745a;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 15px;
+}
+
+.profile {
+    flex: 1;
+    background-color: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #d6e3d5;
+}
+
+.initials {
+    background-color: #dcebdc;
+    color: #496b50;
+    height: 130px;
+    width: 130px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.initials.small {
+    height: 85px;
+    width: 85px;
+    font-size: 27px;
+}
+
+.profile h2 {
+    color: #355b42;
+    font-size: 24px;
+}
+
+/* BUTTONS */
+
+.buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #496b50;
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #35513b;
+}
+
+.btn.secondary {
+    background-color: #dcebdc;
+    color: #355b42;
+}
+
+.btn.secondary:hover {
+    background-color: #c7dec8;
+}
+
+/* CONTENT PAGES */
+
+.container {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.resume-heading {
+    background-color: #e3efe3;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.resume-heading h2 {
+    color: #355b42;
+    font-size: 28px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #dce7da;
+    border-left: 5px solid #a9c8a9;
+}
+
+.card h2 {
+    color: #496b50;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #dcebdc;
+    padding-bottom: 8px;
+}
+
+.card h3 {
+    color: #55745a;
+}
+
+.card ul {
+    padding-left: 25px;
+}
+
+.card li {
+    padding: 4px 0;
+}
+
+/* TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #d6e3d5;
+    padding: 13px;
+    text-align: left;
+}
+
+th {
+    background-color: #e3efe3;
+    color: #355b42;
+}
+
+td {
+    background-color: #ffffff;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #496b50;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+        margin: 25px auto;
+        padding: 20px;
+    }
+
+    .hero-content,
+    .profile {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 9px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+/* PRINT */
+
+@media print {
+    nav, footer, .print-btn {
+        display: none;
+    }
+
+    body {
+        background-color: white;
+    }
+
+    .card {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+}
